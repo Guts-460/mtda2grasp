@@ -1,0 +1,66 @@
+{
+  "_comment1": "CVAE\u8bad\u7ec3\u914d\u7f6e",
+  "cvae_batch_size": 256,
+  "cvae_learning_rate": 0.0001,
+  "cvae_epochs": 100,
+  "beta": 1.0,
+  "latent_size": 16,
+  "hidden_sizes": [
+    4096,
+    2048,
+    1024,
+    256
+  ],
+  "gpu": "cuda:0",
+  "_comment2": "\u6761\u4ef6\u6620\u5c04\u6a21\u5757cmapping\u7684\u8bad\u7ec3\u914d\u7f6e",
+  "d_model": 1024,
+  "nhead": 8,
+  "num_encoder_layers": 8,
+  "dim_feedforward": 4096,
+  "dropout": 0.1,
+  "d_proj": 512,
+  "d_h_head": 512,
+  "cmapping_batch_size": 256,
+  "cmapping_learning_rate": 0.0001,
+  "cmapping_epochs": 50,
+  "weight_decay": 1e-05,
+  "grad_clip": 1,
+  "warmup_steps": 5000,
+  "seq_token_len": 129,
+  "template_pdb": "models/essen/temp_bbs_dataset/{pdbcode}_bb.pdb",
+  "device": "cuda:0",
+  "condition_seq": "models/essen/seq_lib_dataset.txt",
+  "ori_unfolded_cvs": [
+    115.02,
+    33.82
+  ],
+  "target_cvs_u2f": [
+    85,
+    13
+  ],
+  "ori_folded_cvs": [
+    87.38,
+    13.98
+  ],
+  "target_cvs_f2u": [
+    125,
+    40
+  ],
+  "ori_unfolded_energy": -19416.82510948181,
+  "ori_folded_energy": -20248.964736700054,
+  "cvae_save_path": "models/checkpoints/grasp_cvae.pth",
+  "cvae_scaler_path": "models/checkpoints/grasp_cvae_scaler.pkl",
+  "cmapping_save_path": "models/checkpoints/grasp_cmapping.pth",
+  "ori_unfolded": "models/essen/unfolded.pdb",
+  "ori_folded": "models/essen/folded.pdb",
+  "ref_pdb": "models/essen/1AKI_native.pdb",
+  "cvae_recon_num": 50,
+  "Replic_NUM": 8,
+  "NUM_stay": 40,
+  "stepsize": 0.005,
+  "Dstep": 0.002,
+  "MaxStepsize": 0.04,
+  "Tot_step_u2f": 150,
+  "Tot_step_f2u": 150,
+  "MaxIter": 5000
+}

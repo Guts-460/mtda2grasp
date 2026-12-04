@@ -1,0 +1,10 @@
+/inference/models/checkpoints/
+/dataset/scripts/raw_pdbs/
+/dataset/outputs/
+/outputs/
+**/anal/figures/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.env.*

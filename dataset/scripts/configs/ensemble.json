@@ -1,0 +1,17 @@
+{
+  "wild_type": "WT_CODE",
+  "raw_pdb_dir": "raw_pdbs",
+  "mutation_library": "mutation_library/mutations.txt",
+  "samples": 100,
+  "max_torsions": 4,
+  "sigma_deg": 30,
+  "seed": 12345,
+  "ph": 7,
+  "forcefield_xml": [
+    "amber14-all.xml",
+    "implicit/obc2.xml"
+  ],
+  "platform": "CPU",
+  "tolerance": 10,
+  "max_iterations": 2000
+}
